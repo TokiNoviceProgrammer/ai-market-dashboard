@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:50:13+09:00",
+  "generatedAt": "2026-12-17T15:15:22+09:00",
   "generator": "update-data.py (Alpha Vantage, FRED, SEC EDGAR)",
   "notice": {
     "ja": "市場データは日次更新です。取得に失敗した項目は前回の正常値を表示します。",
@@ -213,12 +213,12 @@
         "ticker": "NVDA",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 119.22,
-        "previousClose": 123.62,
-        "change": -4.4,
-        "changePercent": -3.56,
+        "price": 123.28,
+        "previousClose": 119.22,
+        "change": 4.06,
+        "changePercent": 3.41,
         "marketCap": "4.45T",
-        "asOf": "2026-12-16T20:49:46.244087+09:00"
+        "asOf": "2026-12-17T15:14:56.560280+09:00"
       },
       "summary": {
         "ja": [
@@ -313,12 +313,12 @@
         "ticker": "TSM",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 317.41,
-        "previousClose": 323.2,
-        "change": -5.79,
-        "changePercent": -1.79,
+        "price": 333.4,
+        "previousClose": 317.41,
+        "change": 15.99,
+        "changePercent": 5.04,
         "marketCap": "1.39T",
-        "asOf": "2026-12-16T20:49:47.450579+09:00"
+        "asOf": "2026-12-17T15:14:57.690699+09:00"
       },
       "summary": {
         "ja": [
@@ -413,12 +413,12 @@
         "ticker": "CRM",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 161.1,
-        "previousClose": 164.5,
-        "change": -3.4,
-        "changePercent": -2.07,
+        "price": 156.77,
+        "previousClose": 161.1,
+        "change": -4.33,
+        "changePercent": -2.69,
         "marketCap": "231B",
-        "asOf": "2026-12-16T20:49:48.655432+09:00"
+        "asOf": "2026-12-17T15:14:58.823264+09:00"
       },
       "summary": {
         "ja": [
@@ -677,12 +677,12 @@
         "ticker": "INTC",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 51.32,
-        "previousClose": 51.86,
-        "change": -0.54,
-        "changePercent": -1.04,
+        "price": 53.65,
+        "previousClose": 51.32,
+        "change": 2.33,
+        "changePercent": 4.54,
         "marketCap": "168B",
-        "asOf": "2026-12-16T20:49:52.073857+09:00"
+        "asOf": "2026-12-17T15:15:02.111629+09:00"
       },
       "summary": {
         "ja": [
@@ -776,11 +776,11 @@
         "ticker": "NOW",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 77.27,
-        "previousClose": 77.99,
-        "change": -0.72,
-        "changePercent": -0.92,
-        "asOf": "2026-12-16T20:49:53.284256+09:00"
+        "price": 75.91,
+        "previousClose": 77.27,
+        "change": -1.36,
+        "changePercent": -1.76,
+        "asOf": "2026-12-17T15:15:03.234200+09:00"
       },
       "summary": {
         "ja": [
@@ -847,11 +847,11 @@
         "ticker": "PLTR",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 177.96,
-        "previousClose": 175.89,
-        "change": 2.07,
-        "changePercent": 1.18,
-        "asOf": "2026-12-16T20:49:54.478818+09:00"
+        "price": 182.96,
+        "previousClose": 177.96,
+        "change": 5.0,
+        "changePercent": 2.81,
+        "asOf": "2026-12-17T15:15:04.355047+09:00"
       },
       "summary": {
         "ja": [
@@ -918,11 +918,11 @@
         "ticker": "AMD",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 415.79,
-        "previousClose": 408.5,
-        "change": 7.29,
-        "changePercent": 1.78,
-        "asOf": "2026-12-16T20:49:55.687275+09:00"
+        "price": 454.45,
+        "previousClose": 415.79,
+        "change": 38.66,
+        "changePercent": 9.3,
+        "asOf": "2026-12-17T15:15:05.489296+09:00"
       },
       "summary": {
         "ja": [
@@ -989,11 +989,11 @@
         "ticker": "SYM",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 31.94,
-        "previousClose": 30.73,
-        "change": 1.21,
-        "changePercent": 3.94,
-        "asOf": "2026-12-16T20:49:56.988340+09:00"
+        "price": 31.41,
+        "previousClose": 31.94,
+        "change": -0.53,
+        "changePercent": -1.66,
+        "asOf": "2026-12-17T15:15:06.602418+09:00"
       },
       "summary": {
         "ja": [
@@ -1060,11 +1060,11 @@
         "ticker": "TER",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 217.92,
-        "previousClose": 220.03,
-        "change": -2.11,
-        "changePercent": -0.96,
-        "asOf": "2026-12-16T20:49:58.194794+09:00"
+        "price": 237.69,
+        "previousClose": 217.92,
+        "change": 19.77,
+        "changePercent": 9.07,
+        "asOf": "2026-12-17T15:15:07.721409+09:00"
       },
       "summary": {
         "ja": [
@@ -1131,11 +1131,11 @@
         "ticker": "ROK",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 370.62,
-        "previousClose": 382.8,
-        "change": -12.18,
-        "changePercent": -3.18,
-        "asOf": "2026-12-16T20:49:59.405907+09:00"
+        "price": 380.33,
+        "previousClose": 370.62,
+        "change": 9.71,
+        "changePercent": 2.62,
+        "asOf": "2026-12-17T15:15:08.853623+09:00"
       },
       "summary": {
         "ja": [
@@ -1202,11 +1202,11 @@
         "ticker": "PYPL",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 53.05,
-        "previousClose": 54.39,
-        "change": -1.34,
-        "changePercent": -2.46,
-        "asOf": "2026-12-16T20:50:01.548150+09:00"
+        "price": 53.67,
+        "previousClose": 53.05,
+        "change": 0.62,
+        "changePercent": 1.17,
+        "asOf": "2026-12-17T15:15:09.981246+09:00"
       },
       "summary": {
         "ja": [
@@ -1277,7 +1277,7 @@
         "previousClose": 30.95,
         "change": 0.0,
         "changePercent": 0.0,
-        "asOf": "2026-12-16T20:50:02.881385+09:00"
+        "asOf": "2026-12-17T15:15:11.098563+09:00"
       },
       "summary": {
         "ja": [
@@ -1343,11 +1343,11 @@
         "ticker": "IONQ",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 29.76,
-        "previousClose": 28.4,
-        "change": 1.36,
-        "changePercent": 4.79,
-        "asOf": "2026-12-16T20:50:04.077928+09:00"
+        "price": 29.97,
+        "previousClose": 29.76,
+        "change": 0.21,
+        "changePercent": 0.71,
+        "asOf": "2026-12-17T15:15:12.227456+09:00"
       },
       "summary": {
         "ja": [
@@ -1413,11 +1413,11 @@
         "ticker": "RGTI",
         "exchange": "NASDAQ",
         "currency": "USD",
-        "price": 10.69,
-        "previousClose": 9.98,
-        "change": 0.71,
-        "changePercent": 7.11,
-        "asOf": "2026-12-16T20:50:05.279247+09:00"
+        "price": 10.42,
+        "previousClose": 10.69,
+        "change": -0.27,
+        "changePercent": -2.53,
+        "asOf": "2026-12-17T15:15:13.350480+09:00"
       },
       "summary": {
         "ja": [
@@ -1483,11 +1483,11 @@
         "ticker": "QBTS",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 8.77,
-        "previousClose": 8.62,
-        "change": 0.15,
-        "changePercent": 1.74,
-        "asOf": "2026-12-16T20:50:06.479850+09:00"
+        "price": 8.69,
+        "previousClose": 8.77,
+        "change": -0.08,
+        "changePercent": -0.91,
+        "asOf": "2026-12-17T15:15:14.462966+09:00"
       },
       "summary": {
         "ja": [
@@ -1506,6 +1506,15 @@
       },
       "irDocuments": [
         {
+          "date": "2026-12-16",
+          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm",
+          "title": {
+            "ja": "SEC 8-K filing (2026-12-16)",
+            "en": "SEC 8-K filing (2026-12-16)",
+            "ko": "SEC 8-K filing (2026-12-16)"
+          }
+        },
+        {
           "date": "2026-12-08",
           "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000194/qbts-20261204.htm",
           "title": {
@@ -1521,15 +1530,6 @@
             "ja": "SEC 10-Q filing (2026-11-16)",
             "en": "SEC 10-Q filing (2026-11-16)",
             "ko": "SEC 10-Q filing (2026-11-16)"
-          }
-        },
-        {
-          "date": "2026-11-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000183/qbts-20261112.htm",
-          "title": {
-            "ja": "SEC 8-K filing (2026-11-12)",
-            "en": "SEC 8-K filing (2026-11-12)",
-            "ko": "SEC 8-K filing (2026-11-12)"
           }
         }
       ]
@@ -1553,12 +1553,12 @@
       },
       "metric": {
         "symbol": "USD/JPY",
-        "value": 161.8,
-        "previousClose": 161.83,
-        "change": -0.03,
-        "changePercent": -0.02,
+        "value": 162.22,
+        "previousClose": 161.8,
+        "change": 0.42,
+        "changePercent": 0.26,
         "unit": "JPY",
-        "asOf": "2026-12-16T20:50:07.661467+09:00"
+        "asOf": "2026-12-17T15:15:15.568910+09:00"
       },
       "summary": {
         "ja": [
@@ -1685,12 +1685,12 @@
       },
       "metric": {
         "symbol": "US10Y",
-        "value": 4.86,
-        "previousClose": 4.88,
+        "value": 4.84,
+        "previousClose": 4.86,
         "change": -0.02,
         "changePercent": -0.41,
         "unit": "%",
-        "asOf": "2026-12-14T09:00:00+09:00"
+        "asOf": "2026-12-15T09:00:00+09:00"
       },
       "summary": {
         "ja": [
